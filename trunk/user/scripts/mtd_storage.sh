@@ -482,6 +482,11 @@ dhcp-option=252,"\n"
 ### Do NOT forward queries with no domain part
 domain-needed
 
+### 13zl
+### Protect against DNS rebinding attacks
+stop-dns-rebind
+rebind-localhost-ok
+
 EOF
 	if [ -f /usr/bin/vlmcsd ]; then
 		cat >> "$user_dnsmasq_conf" <<EOF
