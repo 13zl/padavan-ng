@@ -22,9 +22,7 @@ sudo apt upgrade
 sudo apt install autoconf autoconf-archive automake autopoint bison build-essential ca-certificates cmake cpio curl dos2unix doxygen fakeroot flex gawk gettext git gperf help2man htop kmod libarchive-tools libblkid-dev libc-ares-dev libcurl4-openssl-dev libdevmapper-dev libev-dev libevent-dev libexif-dev libflac-dev libgmp3-dev libid3tag0-dev libidn2-dev libjpeg-dev libkeyutils-dev libltdl-dev libmpc-dev libmpfr-dev libncurses5-dev libogg-dev libsqlite3-dev libssl-dev libsystemd-dev libtool libtool-bin libudev-dev libunbound-dev libvorbis-dev libxml2-dev locales mc nano pkg-config ppp-dev python3 python3-docutils sshpass texinfo unzip uuid uuid-dev vim wget xxd zlib1g-dev
 
 ```
-[Automatic Padavan firmware builds using GitHub servers](https://github.com/shvchk/padavan-builder-workflow)
-
-[Автоматическая сборка прошивки Padavan на серверах GitHub](https://github.com/shvchk/padavan-builder-workflow/blob/main/README.ru.md)
+[Автоматическая сборка прошивки Padavan на серверах GitHub](https://github.com/13zl/padavan-builder-workflow)
 
 ### Firmware management ###
 ```shell 
@@ -36,37 +34,9 @@ WiFi name 2.4GHz: Padavan_2.4GHz
 WiFi name 5GHz: Padavan_5GHz
 WiFi Password 2.4/5GHz: 1234567890
 ```
-# Для желающих поддержать проект #
-
-Чтобы выразить благодарность и поддержать мою работу:
-
-ЮMoney кошелёк 4100118647832050
-
-Ссылка для быстрого пополнения https://yoomoney.ru/to/4100118647832050
-
-ЮMoney виртуальная карта 5599 0020 6991 1404
-
-Виртуальная карта Приват Банка гривна: 5169 3600 0910 4443
-
-Виртуальная карта Приват Банка USD: 5169 3600 0910 4385
-
 Большое спасибо вам за вашу поддержку!
 
 Желаю всем добра, а так же Здоровья! Вы даёте мне возможоность жить и дышать! © by Sergey Hadzhioglu
-
-# For those who want to support the project #
-
-To express gratitude and support my work:
-
-ЮMoney wallet 4100118647832050
-
-Link for quick replenishment https://yoomoney.ru/to/4100118647832050
-
-ЮMoney Virtual Card 5599 0020 6991 1404
-
-Virtual Card Privat Bank UAH: 5169 3600 0910 4443
-
-Virtual Card Privat Bank USD: 5169 3600 0910 4385
 
 Thank you very much for your support!
 
