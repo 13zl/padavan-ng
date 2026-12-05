@@ -61,17 +61,17 @@
  *
  * 127.0.0.1    localhost.localdomain localhost
  * ::1          localhost.localdomain localhost
- * 192.168.13.1  host.example.com host
- * 192.168.13.5  host.example.com host
+ * 192.168.1.1  host.example.com host
+ * 192.168.1.5  host.example.com host
  * 2620:1234::1 host.example.com host6.example.com host6 host
  *
  * This will yield 2 entries.
  *  1) ips: 127.0.0.1,::1
  *     hosts: localhost.localdomain,localhost
- *  2) ips: 192.168.13.1,192.168.13.5,2620:1234::1
+ *  2) ips: 192.168.1.1,192.168.1.5,2620:1234::1
  *     hosts: host.example.com,host,host6.example.com,host6
  *
- * It could be argued that if searching for 192.168.13.1 that the 'host6'
+ * It could be argued that if searching for 192.168.1.1 that the 'host6'
  * hostnames should not be returned, but this implementation will return them
  * since they are related.  It is unlikely this will matter in the real world.
  */
