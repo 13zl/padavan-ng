@@ -442,7 +442,7 @@ EOF
 
 function FindProxyForURL(url, host)
 {
-  if (dnsDomainIs(host, "onion")) return "SOCKS 192.168.1.1:9050";
+  if (dnsDomainIs(host, "onion")) return "SOCKS 192.168.13.1:9050";
   return "DIRECT";
 }
 EOF
@@ -510,7 +510,7 @@ EOF
 		cat > "$user_dhcp_conf" <<EOF
 # Custom user hosts for dhcp_hostsfile
 # Example:
-#6C:96:CF:E0:95:55,192.168.1.10,iMac
+#6C:96:CF:E0:95:55,192.168.13.10,iMac
 
 EOF
 		chmod 644 "$user_dhcp_conf"
@@ -543,7 +543,7 @@ EOF
 		cat > "$user_hosts" <<EOF
 # Custom user hosts file
 # Example:
-# 192.168.1.100		Boo
+# 192.168.13.100		Boo
 
 EOF
 		chmod 644 "$user_hosts"
