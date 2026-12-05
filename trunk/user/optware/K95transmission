@@ -9,7 +9,7 @@ SVC_ROOT=1
 SVC_PRIORITY=3
 
 # access control list for transmission RPC. Please add actual address mask.
-RPC_ACL="127.0.0.1,192.168.13.*"
+RPC_ACL="127.0.0.1,192.168.1.*"
 
 # relative path for downloads, searching on any partitions
 REL_DLPATH="share/Download"
