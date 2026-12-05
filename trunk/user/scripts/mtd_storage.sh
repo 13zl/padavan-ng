@@ -499,7 +499,7 @@ EOF
 # Custom user servers file for dnsmasq
 
 ### Use time server update bypassing DoT/DoH
-server=/ntp.org/time.cloudflare.com/time.google.com/time.in.ua/1.1.1.1
+server=/vniiftri.ru/ntp.org/77.88.8.8
 
 EOF
 		chmod 644 "$user_dnsmasq_servers"
